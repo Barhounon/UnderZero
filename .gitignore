@@ -1,0 +1,26 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+*.exe
+*.exe~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and runtime data
+*.log
+underzero_rate_limit.json
+underzero_rate_limit.timestamp
+
+# Temp files
+*.tmp
+*.deleting*

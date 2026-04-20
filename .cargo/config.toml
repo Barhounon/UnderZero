@@ -1,0 +1,11 @@
+[build]
+# Enable additional checks in release builds
+# target-cpu=native removed for portability
+rustflags = [
+    "-C", "codegen-units=1",
+]
+
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+    "-C", "link-args=-Wl,--nxcompat -Wl,--dynamicbase",
+]
