@@ -4,10 +4,6 @@
 **UnderZero** is a free, open‑source, ad‑free encryption tool for Windows.  
 It lets you encrypt files and folders with strong AES‑256‑GCM encryption, Argon2id key derivation, and optional 24‑word recovery phrases. No cloud, no tracking – just secure local encryption.
 
-<p align="center">
-  <img src="assets/screenshot.png" alt="UnderZero GUI" width="500"/>
-</p>
-
 ## ✨ Features
 
 - 🔒 **AES‑256‑GCM** authenticated encryption
@@ -109,8 +105,8 @@ MIT License – see [LICENSE](LICENSE) for details.
 
 **Barhoun** – *solo developer, open‑source enthusiast*
 
-- Website: [https://barhoun.com](https://barhoun.com) *(update with your real site)*
-- GitHub: [@yourusername](https://github.com/yourusername)
+- Website: [https://barhounservices.online](https://barhounservices.online) *(update with your real site)*
+- GitHub: [@Barhounon](https://github.com/Barhounon)
 
 ---
 
